@@ -181,6 +181,6 @@ Existe outro serviço utilizando a porta HTTPS.
 
 # 👨‍💻 Autor
 
-Desenvolvido por **Guilherme Severino Bezerra**
+Desenvolvido por **Guilherme Severino Bezerra** **Felipe dos Santos rosa** **Gabriel** 
 
 Projeto acadêmico — SmartVaga 🚗
